@@ -1,4 +1,4 @@
-# Furniture Detection and 3D Measurement System
+# Final Evaluation – ML Intern: Furniture Rack 
 
 An object detection and depth estimation project developed as part of the **NSSL ML Intern Final Evaluation**.
 
